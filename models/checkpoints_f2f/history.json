@@ -1,0 +1,78 @@
+[
+  {
+    "epoch": 1,
+    "train": {
+      "loss": 0.17390694660114822,
+      "frame_acc": 0.9256402014357655,
+      "video_acc": 0.9964285714285714,
+      "confidence_mean": 0.4996049102766121,
+      "confidence_stdev": 0.4331851503632685,
+      "num_videos": 1400
+    },
+    "val": {
+      "loss": 0.08537021992395755,
+      "frame_acc": 0.9663333333333334,
+      "video_acc": 0.9866666666666667,
+      "confidence_mean": 0.4893192880293943,
+      "confidence_stdev": 0.4759509124026977,
+      "num_videos": 300
+    }
+  },
+  {
+    "epoch": 2,
+    "train": {
+      "loss": 0.04819355231282419,
+      "frame_acc": 0.9812850458944963,
+      "video_acc": 0.9971428571428571,
+      "confidence_mean": 0.49999285866544135,
+      "confidence_stdev": 0.482784988051133,
+      "num_videos": 1400
+    },
+    "val": {
+      "loss": 0.10369800931806412,
+      "frame_acc": 0.9615,
+      "video_acc": 0.9833333333333333,
+      "confidence_mean": 0.4724514814815762,
+      "confidence_stdev": 0.4797324955718139,
+      "num_videos": 300
+    }
+  },
+  {
+    "epoch": 3,
+    "train": {
+      "loss": 0.033881439941240814,
+      "frame_acc": 0.9867852423300832,
+      "video_acc": 0.9971428571428571,
+      "confidence_mean": 0.4995908677957542,
+      "confidence_stdev": 0.4883837069951156,
+      "num_videos": 1400
+    },
+    "val": {
+      "loss": 0.12572173206067283,
+      "frame_acc": 0.961,
+      "video_acc": 0.9833333333333333,
+      "confidence_mean": 0.4793538467888785,
+      "confidence_stdev": 0.4827194231637861,
+      "num_videos": 300
+    }
+  },
+  {
+    "epoch": 4,
+    "train": {
+      "loss": 0.024612734995814574,
+      "frame_acc": 0.9902853673345476,
+      "video_acc": 0.9978571428571429,
+      "confidence_mean": 0.5001751225586383,
+      "confidence_stdev": 0.49123273364771336,
+      "num_videos": 1400
+    },
+    "val": {
+      "loss": 0.09578612957602982,
+      "frame_acc": 0.9713333333333334,
+      "video_acc": 0.99,
+      "confidence_mean": 0.4917284757298308,
+      "confidence_stdev": 0.4871526276008199,
+      "num_videos": 300
+    }
+  }
+]

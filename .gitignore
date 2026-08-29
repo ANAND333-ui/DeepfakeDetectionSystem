@@ -1,0 +1,6 @@
+datasets/
+FaceForensics++_C23/
+
+__pycache__/
+*.pyc
+.idea/

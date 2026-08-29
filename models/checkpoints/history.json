@@ -1,0 +1,78 @@
+[
+  {
+    "epoch": 1,
+    "train": {
+      "loss": 0.1341375060345968,
+      "frame_acc": 0.9443055158616748,
+      "video_acc": 1.0,
+      "confidence_mean": 0.4972479020111624,
+      "confidence_stdev": 0.44801374953089346,
+      "num_videos": 1400
+    },
+    "val": {
+      "loss": 0.07451375637679603,
+      "frame_acc": 0.9693077564637198,
+      "video_acc": 0.9833333333333333,
+      "confidence_mean": 0.49222559072366173,
+      "confidence_stdev": 0.47990102213451447,
+      "num_videos": 300
+    }
+  },
+  {
+    "epoch": 2,
+    "train": {
+      "loss": 0.03296634957488977,
+      "frame_acc": 0.9876036010288654,
+      "video_acc": 1.0,
+      "confidence_mean": 0.4999156847280322,
+      "confidence_stdev": 0.4882366919475054,
+      "num_videos": 1400
+    },
+    "val": {
+      "loss": 0.08333512213340086,
+      "frame_acc": 0.9684737281067556,
+      "video_acc": 0.9833333333333333,
+      "confidence_mean": 0.5115323460306254,
+      "confidence_stdev": 0.4843948458468475,
+      "num_videos": 300
+    }
+  },
+  {
+    "epoch": 3,
+    "train": {
+      "loss": 0.02165854117781774,
+      "frame_acc": 0.991926264647042,
+      "video_acc": 1.0,
+      "confidence_mean": 0.49968449845985985,
+      "confidence_stdev": 0.4925693128691087,
+      "num_videos": 1400
+    },
+    "val": {
+      "loss": 0.14990860783100401,
+      "frame_acc": 0.9604670558798999,
+      "video_acc": 0.9733333333333334,
+      "confidence_mean": 0.5211340317251056,
+      "confidence_stdev": 0.4866351327694018,
+      "num_videos": 300
+    }
+  },
+  {
+    "epoch": 4,
+    "train": {
+      "loss": 0.013302022563618301,
+      "frame_acc": 0.9951414689911403,
+      "video_acc": 1.0,
+      "confidence_mean": 0.49976270800778505,
+      "confidence_stdev": 0.49518570012015123,
+      "num_videos": 1400
+    },
+    "val": {
+      "loss": 0.08160476077176074,
+      "frame_acc": 0.9759799833194328,
+      "video_acc": 0.99,
+      "confidence_mean": 0.490213857747599,
+      "confidence_stdev": 0.4906848267938021,
+      "num_videos": 300
+    }
+  }
+]
